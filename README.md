@@ -17,5 +17,4 @@ The activity section below is refreshed automatically by a scheduled GitHub Acti
 7. 🗣 Commented on PR #4 in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/issues/4#issuecomment-6785255902)
 8. 🔀 Merged PR #5 in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/pull/5)
 9. 📥 Opened PR #5 in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/pull/5)
-10. 🗑️ Deleted a branch o-level/gated-deploy in [Xiu-D/devops-pages-lab](https://github.com/Xiu-D/devops-pages-lab)
 <!--END_SECTION:activity-->
