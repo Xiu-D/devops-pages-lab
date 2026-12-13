@@ -14,8 +14,4 @@ The activity section below is refreshed automatically by a scheduled GitHub Acti
 4. 🔎 Updated PR #33 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/33#pullrequestreview-6191424512)
 5. 🔎 Updated PR #33 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/33#pullrequestreview-6191037557)
 6. 📥 Opened PR #37 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/37)
-7. 🎉 Created a new branch feature/receipt-endpoint in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/tree/feature/receipt-endpoint)
-8. 📝 Committed to main in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/commit/5707104b851252786bde57a91c40832d3e78d68c)
-9. 🎉 Created a new branch main in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/tree/main)
-10. 📝 Committed to feature/receipt-endpoint in [Xiu-D/devsecops-lab](https://github.com/Xiu-D/devsecops-lab/commit/c965be70a8d0f5f7024ba22ff758f1ba6a86cb12)
 <!--END_SECTION:activity-->
