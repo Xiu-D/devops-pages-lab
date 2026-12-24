@@ -8,10 +8,12 @@ The activity section below is refreshed automatically by a scheduled GitHub Acti
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Created a new branch fix/26-english-ui in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/tree/fix/26-english-ui)
-2. 📝 Committed to main in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/commit/941a8ff9d4524865b9becbf8a0eda654623a95dc)
-3. 🔀 Merged PR #37 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/37)
-4. 🔎 Updated PR #33 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/33#pullrequestreview-6191424512)
-5. 🔎 Updated PR #33 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/33#pullrequestreview-6191037557)
-6. 📥 Opened PR #37 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/37)
+1. 📝 Committed to claude/dazzling-volta-f8gup8 in [Xiu-D/LearnJPN](https://github.com/Xiu-D/LearnJPN/commit/cc6656b58020a096c641d7ccea0f399d66516436)
+2. 📝 Committed to claude/dazzling-volta-f8gup8 in [Xiu-D/LearnJPN](https://github.com/Xiu-D/LearnJPN/commit/3ff4843609f1766aef29a96ee0ac9778cc9b45a9)
+3. 🎉 Created a new branch fix/26-english-ui in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/tree/fix/26-english-ui)
+4. 📝 Committed to main in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/commit/941a8ff9d4524865b9becbf8a0eda654623a95dc)
+5. 🔀 Merged PR #37 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/37)
+6. 🔎 Updated PR #33 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/33#pullrequestreview-6191424512)
+7. 🔎 Updated PR #33 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/33#pullrequestreview-6191037557)
+8. 📥 Opened PR #37 in [Tai4J/ticket-socket-devops](https://github.com/Tai4J/ticket-socket-devops/pull/37)
 <!--END_SECTION:activity-->
